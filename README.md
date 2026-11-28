@@ -10,13 +10,13 @@
 
 <div align="left">
 
-💼 &nbsp;**Data Infrastructure Engineer** at the **State of Michigan** — designing aggregate data layers on AWS that consolidate 15+ siloed sources and power executive reporting for leadership.
+💼 &nbsp;**Data Engineer II** at **Lennar** — working on data engineering in homebuilding.
 
-🚀 &nbsp;Previously at **KaHa Technologies** (2B+ monthly events, 10M+ wearable users) and **Nutanix** (Cloud & APIs).
+🚀 &nbsp;Previously at **Ottawa Area ISD** (AWS data lake unifying 15+ sources), **KaHa Technologies** (2B+ monthly events, 10M+ wearable users), and **Nutanix** (Cloud & APIs).
 
 🎓 &nbsp;**MS Computer Science**, University of Texas at Arlington.
 
-✍️ &nbsp;I write about data engineering and visualization on [Medium](https://ravi-rajpurohit.medium.com/) · All links at [Portfolio](https://ravi-rajpurohit.vercel.app/)
+✍️ &nbsp;I write about data engineering and visualization on [Medium](https://ravi-rajpurohit.medium.com/) · All links at [Portfolio](https://www.ravirajpurohit.com/)
 
 ⚡ &nbsp;Hobbies — racket sports 🏸🎾🏓, music 🎸, cooking 🧑‍🍳, and thoughtful conversations.
 
@@ -36,7 +36,7 @@
   <a href="https://ravi-rajpurohit.medium.com/" target="_blank">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
   </a>
-  <a href="http://ravi-rajpurohit.vercel.app/" target="_blank">
+  <a href="https://www.ravirajpurohit.com/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=bento&logoColor=white"/>
   </a>
 </div>
@@ -59,7 +59,6 @@
 
 </div>
 
-
 <br/>
 
 <h2 align="center">🚀 Featured Projects</h2>
@@ -69,34 +68,37 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 PlacesOps</h3>
-      <p>End-to-end BI dashboard prototype simulating a modern data stack for facilities & operations management. Dual view for business stakeholders and data engineers.</p>
-      <p><strong>dbt · DuckDB · Streamlit · Python · SQL</strong></p>
-      <a href="https://places-ops.streamlit.app/">🔗 Live Demo</a>
+      <h3>⌚ Member Insights Lakehouse</h3>
+      <a href="https://member-insights.streamlit.app/"><img src="https://www.ravirajpurohit.com/images/ss_member_insights_cover.png" width="400" alt="Member Insights Lakehouse dashboard showing wearable analytics"></a>
+      <p>Synthetic wearable and app events feed daily member metrics, retention cohorts, and experiment readouts.</p>
+      <p><img src="https://img.shields.io/badge/DuckDB-534400?style=flat-square&amp;logo=duckdb&amp;logoColor=white" alt="DuckDB"> <img src="https://img.shields.io/badge/Streamlit-C82C37?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-475569?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"></p>
+      <a href="https://member-insights.streamlit.app/">🔗 Live Demo</a> · <a href="https://www.ravirajpurohit.com/projects/member-insights">Case Study</a>
     </td>
     <td width="50%" valign="top">
-      <h3>📱 App Store Ecosystem Analytics</h3>
-      <p>Interactive D3.js visualization of 13+ years of App Store history. Turned 500MB of raw data into a smooth 50KB interactive data story — published on Medium.</p>
-      <p><strong>D3.js · Python · Pandas · HTML/CSS</strong></p>
-      <a href="https://ravi-rajpurohit.medium.com/the-genre-wars-how-i-visualized-13-years-of-app-store-history-without-crashing-your-browser-f56817e2b52d">📝 Read on Medium</a>
+      <h3>🏢 PlacesOps</h3>
+      <a href="https://places-ops.streamlit.app/"><img src="https://www.ravirajpurohit.com/images/ss_placesOps.png" width="400" alt="PlacesOps dashboard showing construction spend and budget metrics"></a>
+      <p>A construction analytics hub for tracking budget variance and vendor risk, with dbt health checks over a shared DuckDB spend mart.</p>
+      <p><img src="https://img.shields.io/badge/dbt-C94122?style=flat-square&amp;logo=dbt&amp;logoColor=white" alt="dbt"> <img src="https://img.shields.io/badge/DuckDB-534400?style=flat-square&amp;logo=duckdb&amp;logoColor=white" alt="DuckDB"> <img src="https://img.shields.io/badge/Streamlit-C82C37?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-475569?style=flat-square" alt="SQL"></p>
+      <a href="https://places-ops.streamlit.app/">🔗 Live Demo</a> · <a href="https://www.ravirajpurohit.com/projects/places-ops">Case Study</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗽 Uber NYC Dashboard</h3>
-      <p>Geospatial analytics dashboard exploring Uber pickup/dropoff patterns across New York City. Interactive maps, neighborhood analysis, and time-based filtering.</p>
-      <p><strong>Streamlit · Pandas · NumPy · Python</strong></p>
-      <a href="https://uber-nyc-dashboard.streamlit.app/">🔗 Live Demo</a>
+      <h3>🏡 UnitIQ</h3>
+      <a href="https://unitiq-ravi.vercel.app/"><img src="https://www.ravirajpurohit.com/images/ss_unitiq.webp" width="400" alt="UnitIQ residential comparison and sunlight modeling interface"></a>
+      <p>Compare fictional homes by price, floor plan, and modeled sunlight. Explore how daylight changes in 2D floor plans and 3D views.</p>
+      <p><img src="https://img.shields.io/badge/Next.js-24292F?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Three.js-24292F?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/Tailwind%20CSS-087EA4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS"></p>
+      <a href="https://unitiq-ravi.vercel.app/">🔗 Live Demo</a> · <a href="https://www.ravirajpurohit.com/projects/unitiq">Case Study</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 ChatPilot</h3>
-      <p>Versatile AI chat application supporting multiple LLM providers. Clean interface with plans for model switching, prompt memory, and LangChain integration.</p>
-      <p><strong>Streamlit · Gemini API · OpenAI API · Python</strong></p>
-      <a href="https://github.com/ravi-rajpurohit-gh/chat-pilot">🔗 View on GitHub</a>
+      <h3>🗽 Uber NYC Dashboard</h3>
+      <a href="https://uber-nyc-dashboard.streamlit.app/"><img src="https://www.ravirajpurohit.com/images/ss_uberDashboard.png" width="400" alt="Uber NYC Dashboard showing pickup analytics"></a>
+      <p>Explore roughly a million NYC Uber pickups through interactive maps, anomaly detection, and an AI analyst.</p>
+      <p><img src="https://img.shields.io/badge/Streamlit-C82C37?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-315B92?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"></p>
+      <a href="https://uber-nyc-dashboard.streamlit.app/">🔗 Live Demo</a>
     </td>
   </tr>
 </table>
-
 
 <br/>
 <h2 align="center">⚒️ My Toolkit</h2>
@@ -160,7 +162,6 @@
 </div>
 
 <br/>
-<hr/>
 
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Raleway&size=25&center=true&vCenter=true&width=500&height=50&duration=4000&pause=500&lines=Thanks+for+visiting+👨🏻‍💻;Let's+connect+on+LinkedIn!;Always+open+to+collaborate" />
